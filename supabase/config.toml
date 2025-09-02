@@ -1,0 +1,13 @@
+project_id = "culduuaufrlcjrmixwkl"
+
+[functions.generate-story]
+verify_jwt = false
+
+[functions.generate-feedback-link]
+verify_jwt = false
+
+[functions.submit-feedback]
+verify_jwt = false
+
+[functions.fetch-feedback]
+verify_jwt = false
